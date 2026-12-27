@@ -1,0 +1,10 @@
+{
+  "name": "octo-props-public-answers",
+  "displayName": "Octo Props: Benefits, Care and State Rules",
+  "version": "1.0.0",
+  "description": "Eight free lookups in one install: disability benefits, unemployment, pay laws, FAFSA, small claims, homeschooling, nursing homes and assisted living, and fishing and hunting licenses. Official U.S. sources, no account.",
+  "author": { "name": "Octo Props", "email": "support@octo-props.com", "url": "https://octo-props.com" },
+  "homepage": "https://octo-props.com",
+  "license": "MIT",
+  "keywords": ["SSDI", "SSI", "unemployment", "minimum wage", "FAFSA", "small claims", "homeschool", "nursing home", "assisted living", "fishing license", "hunting license"]
+}

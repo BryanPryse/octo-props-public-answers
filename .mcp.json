@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "ssi-ssdi-disability-benefits": { "type": "http", "url": "https://ssdi.octo-props.com/mcp" },
+    "nursing-home-assisted-living-hospice-finder": { "type": "http", "url": "https://nursing-homes.octo-props.com/mcp" },
+    "unemployment-benefits-by-state": { "type": "http", "url": "https://unemployment.octo-props.com/mcp" },
+    "minimum-wage-pay-laws-by-state": { "type": "http", "url": "https://minimum-wage.octo-props.com/mcp" },
+    "fafsa-financial-aid-calculator": { "type": "http", "url": "https://fafsa.octo-props.com/mcp" },
+    "small-claims-court-by-state": { "type": "http", "url": "https://small-claims.octo-props.com/mcp" },
+    "homeschool-laws-by-state": { "type": "http", "url": "https://homeschool.octo-props.com/mcp" },
+    "fishing-hunting-licenses-by-state": { "type": "http", "url": "https://hunting-fishing.octo-props.com/mcp" }
+  }
+}
