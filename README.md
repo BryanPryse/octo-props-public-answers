@@ -32,7 +32,7 @@ Each connector is also listed on its own in the Claude directory. If you already
 
 ## Privacy
 
-When Claude uses a connector, it sends that connector the details needed to answer, such as a state, a ZIP code or an income figure. All eight servers are run by Octo Props. The details are used to answer and are not stored, sold or used for advertising. The connectors do not ask for names, Social Security numbers or account numbers. Full policy: https://octo-props.com/privacy
+When Claude uses a connector, it sends that connector the details needed to answer, such as a state, a ZIP code or an income figure. All eight servers are run by Octo Props. The details are used to answer and are not stored, sold or used for advertising. One tool uses names and, if you give them, mailing addresses: the small claims demand letter, which puts them in the letter it writes for you. No connector asks for Social Security numbers or account numbers. Full policy: https://octo-props.com/privacy
 
 ## Limits
 
